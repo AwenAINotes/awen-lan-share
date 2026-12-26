@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Runtime logs & temp uploads
+startup_error.log
+.uploading_*.part
+
+# Environment & Secrets
+.env
+.env.*
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
