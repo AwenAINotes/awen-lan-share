@@ -20,6 +20,12 @@
 
 ---
 
+## 网页端界面预览
+
+![Awen LAN Share 网页端界面](./assets/web_ui_preview.png)
+
+---
+
 ## 核心特性
 
 - **零第三方依赖**：纯 Python 3 标准库实现，无需 `pip install`，前端纯离线无任何外部 CDN 依赖。

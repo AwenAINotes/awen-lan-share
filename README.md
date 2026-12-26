@@ -20,6 +20,12 @@ No client app required — open a browser on any PC, Mac, Linux, Android, or iOS
 
 ---
 
+## Web UI Preview
+
+![Awen LAN Share Web UI](./assets/web_ui_preview.png)
+
+---
+
 ## Key Features
 
 - **Zero Third-Party Dependencies**: Runs out of the box on Python 3 Standard Library — no `pip install`, no external CDNs, 100% offline.
